@@ -215,141 +215,138 @@
                 <p>A selection of innovative AI and computer vision projects showcasing practical applications</p>
             </div>
 
-            <div class="projects-grid">
+            <div class="projects-container">
                 <!-- Project 1: ANPR -->
-                <div class="project-card fade-in-up delay-100">
-                    <div class="project-image">
+                <div class="project-row">
+                    <div class="project-image-container">
                         <img src="/static/images/anpr_project.png" alt="ANPR System">
                     </div>
-                    <div class="project-content">
-                        <h3>Edge-AI Powered ANPR Parking Management System</h3>
-                        <p>Developed a high-performance ANPR software system using FastAPI and OpenCV, leveraging a
-                            custom-trained YOLO11n model for precise license plate detection. Engineered a robust
-                            asynchronous architecture to handle real-time video streaming and process concurrent
-                            entry/exit requests efficiently on edge devices.</p>
-                        <div class="tags">
-                            <span>Python</span>
-                            <span>FastAPI</span>
-                            <span>YOLO11n</span>
-                            <span>OpenCV</span>
-                            <span>AWS S3</span>
+                    <div class="project-info glass">
+                        <h3 class="text-gradient-accent">Edge-AI Powered ANPR</h3>
+                        <p>A high-performance parking management system deployed on edge devices. It leverages a
+                            custom-trained YOLO11n model for precise license plate detection and uses asynchronous
+                            architecture to handle real-time video streaming.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">FastAPI</span>
+                            <span class="project-tag">YOLO11n</span>
+                            <span class="project-tag">OpenCV</span>
+                            <span class="project-tag">AWS S3</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn primary">View Details</a>
                         </div>
                     </div>
                 </div>
 
                 <!-- Project 2: PVMS -->
-                <div class="project-card fade-in-up delay-200">
-                    <div class="project-image">
+                <div class="project-row">
+                    <div class="project-image-container">
                         <img src="/static/images/pvms_project.png" alt="PVMS System">
                     </div>
-                    <div class="project-content">
-                        <h3>PVMS (Parking Violation Management System)</h3>
-                        <p>Built a real-time violation detection backend using FastAPI and YOLO11n to continuously
-                            monitor restricted Regions of Interest (ROI) for unauthorized parking. Implemented automated
-                            incident logic using OpenCV to calculate vehicle coordinates via Euclidean distance and
-                            generate violation reports.</p>
-                        <div class="tags">
-                            <span>Python</span>
-                            <span>FastAPI</span>
-                            <span>YOLO11n</span>
-                            <span>OpenCV</span>
-                            <span>MQTT</span>
+                    <div class="project-info glass">
+                        <h3 class="text-gradient-accent">Violation Management</h3>
+                        <p>Real-time violation detection backend that continuously monitors restricted zones. It
+                            implements automated incident logic using Euclidean distance calculations to generate
+                            instant violation reports and alerts.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">Python</span>
+                            <span class="project-tag">FastAPI</span>
+                            <span class="project-tag">OpenCV</span>
+                            <span class="project-tag">MQTT</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn primary">View Details</a>
                         </div>
                     </div>
                 </div>
 
                 <!-- Project 3: CPGS -->
-                <div class="project-card fade-in-up delay-300">
-                    <div class="project-image">
+                <div class="project-row">
+                    <div class="project-image-container">
                         <img src="/static/images/cpgs_project.png" alt="CPGS System">
                     </div>
-                    <div class="project-content">
-                        <h3>CPGS (Camera Guided Parking System)</h3>
-                        <p>Designed a smart parking solution using Django to monitor multiple parking slots
-                            simultaneously for vacancy, occupancy, or obstacle status. Integrated Paddle OCR to extract
-                            license plate numbers immediately upon vehicle detection, linking specific vehicles to
-                            specific parking slots.</p>
-                        <div class="tags">
-                            <span>Python</span>
-                            <span>Django</span>
-                            <span>MQTT</span>
-                            <span>Paddle OCR</span>
-                            <span>Computer Vision</span>
+                    <div class="project-info glass">
+                        <h3 class="text-gradient-accent">Camera Guided Parking</h3>
+                        <p>Smart parking solution monitoring multiple slots simultaneously. Integrated with Paddle OCR
+                            for immediate license plate extraction, linking specific vehicles to specific parking slots
+                            for efficient management.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">Django</span>
+                            <span class="project-tag">Paddle OCR</span>
+                            <span class="project-tag">MQTT</span>
+                            <span class="project-tag">Computer Vision</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn primary">View Details</a>
                         </div>
                     </div>
                 </div>
 
                 <!-- Project 4: Phishing Detection -->
-                <div class="project-card fade-in-up delay-100">
-                    <div class="project-image">
+                <div class="project-row">
+                    <div class="project-image-container">
                         <img src="/static/images/phishing_project.png" alt="Phishing Detection">
                     </div>
-                    <div class="project-content">
-                        <h3>Phishing Detection End To End</h3>
-                        <p>Developed a comprehensive machine learning pipeline for phishing detection, achieving 97.5%
-                            accuracy using optimized classification algorithms. Deployed the solution using Flask and
-                            Docker on AWS infrastructure (ECR, S3, App Runner) to ensure scalability and reliability.
-                        </p>
-                        <div class="tags">
-                            <span>Python</span>
-                            <span>Scikit-learn</span>
-                            <span>AWS</span>
-                            <span>Docker</span>
-                            <span>Flask</span>
-                            <span>MongoDB</span>
+                    <div class="project-info glass">
+                        <h3 class="text-gradient-accent">Phishing Detection AI</h3>
+                        <p>Comprehensive machine learning pipeline achieving 97.5% accuracy in detecting phishing
+                            domains. Deployed on AWS infrastructure using Docker and Flask for scalable, real-time
+                            threat analysis.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">Scikit-learn</span>
+                            <span class="project-tag">AWS</span>
+                            <span class="project-tag">Docker</span>
+                            <span class="project-tag">Flask</span>
                         </div>
                         <div class="project-links">
-                            <a href="https://github.com/shashanksa26/Phishing-Detection.git" class="link-btn"
-                                target="_blank"><i class="fab fa-github"></i> Code</a>
+                            <a href="https://github.com/shashanksa26/Phishing-Detection.git" target="_blank"
+                                class="btn primary">View Code</a>
                         </div>
                     </div>
                 </div>
 
                 <!-- Project 5: Sign Language -->
-                <div class="project-card fade-in-up delay-200">
-                    <div class="project-image">
+                <div class="project-row">
+                    <div class="project-image-container">
                         <img src="/static/images/sign_language_project.png" alt="Sign Language Detection">
                     </div>
-                    <div class="project-content">
-                        <h3>Sign Language Detection</h3>
-                        <p>Built a real-time sign language recognition system leveraging MediaPipe for hand landmark
-                            detection and TensorFlow for gesture classification. Created a custom data collection
-                            pipeline to capture and preprocess a diverse dataset of hand gestures for model training.
+                    <div class="project-info glass">
+                        <h3 class="text-gradient-accent">Sign Language Recognition</h3>
+                        <p>Real-time gesture recognition system using MediaPipe and TensorFlow. Translates sign language
+                            into text instantly, bridging communication gaps with high-accuracy hand landmark detection.
                         </p>
-                        <div class="tags">
-                            <span>Python</span>
-                            <span>TensorFlow</span>
-                            <span>OpenCV</span>
-                            <span>Mediapipe</span>
-                            <span>Numpy</span>
+                        <div class="project-tags">
+                            <span class="project-tag">TensorFlow</span>
+                            <span class="project-tag">MediaPipe</span>
+                            <span class="project-tag">OpenCV</span>
+                            <span class="project-tag">Numpy</span>
                         </div>
                         <div class="project-links">
-                            <a href="https://github.com/shashanksa26/Sign-Language-Detection.git" class="link-btn"
-                                target="_blank"><i class="fab fa-github"></i> Code</a>
+                            <a href="https://github.com/shashanksa26/Sign-Language-Detection.git" target="_blank"
+                                class="btn primary">View Code</a>
                         </div>
                     </div>
                 </div>
 
                 <!-- Project 6: Skin Disease -->
-                <div class="project-card fade-in-up delay-300">
-                    <div class="project-image">
+                <div class="project-row">
+                    <div class="project-image-container">
                         <img src="/static/images/skin_disease_project.png" alt="Skin Disease Detection">
                     </div>
-                    <div class="project-content">
-                        <h3>Skin Disease Detection</h3>
-                        <p>Developed a medical diagnostic tool using the EfficientNet-B0 architecture trained on the
-                            HAM10000 dataset to detect skin diseases. Achieved a validation accuracy of 92.31%,
-                            demonstrating high reliability in classifying various types of skin lesions.</p>
-                        <div class="tags">
-                            <span>Python</span>
-                            <span>Django</span>
-                            <span>PyTorch</span>
-                            <span>EfficientNet-B0</span>
-                            <span>OpenCV</span>
+                    <div class="project-info glass">
+                        <h3 class="text-gradient-accent">Skin Disease Diagnosis</h3>
+                        <p>Medical diagnostic tool powered by EfficientNet-B0. Achieved 92.31% validation accuracy in
+                            classifying skin lesions, providing a reliable second opinion for dermatological conditions.
+                        </p>
+                        <div class="project-tags">
+                            <span class="project-tag">PyTorch</span>
+                            <span class="project-tag">EfficientNet</span>
+                            <span class="project-tag">Django</span>
+                            <span class="project-tag">OpenCV</span>
                         </div>
                         <div class="project-links">
                             <a href="https://github.com/shashanksa26/ai_tool_for_Skin_disease_detection.git"
-                                class="link-btn" target="_blank"><i class="fab fa-github"></i> Code</a>
+                                target="_blank" class="btn primary">View Code</a>
                         </div>
                     </div>
                 </div>

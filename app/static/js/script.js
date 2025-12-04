@@ -32,13 +32,16 @@ document.addEventListener('DOMContentLoaded', () => {
     }, observerOptions);
 
     // Apply animation classes to elements
-    const animateElements = document.querySelectorAll('.skill-category, .project-card, .info-item, .contact-form-wrapper');
+    const animateElements = document.querySelectorAll('.skill-category, .project-row, .info-item, .contact-form-wrapper, .hero-text, .section-header');
 
     animateElements.forEach((el, index) => {
-        el.style.opacity = '0';
-        el.style.transform = 'translateY(20px)';
-        el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
-        el.style.transitionDelay = `${index % 3 * 0.1}s`; // Stagger effect
+        // Only set initial styles if not already set by CSS (like project-row)
+        if (!el.classList.contains('project-row')) {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        }
+
         observer.observe(el);
     });
 });
